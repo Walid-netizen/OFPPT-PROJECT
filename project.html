@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Projet Pratique — Simulateur d'exécution | OFPPT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/project.css" />
+  </head>
+  <body class="theme-dark">
+    <canvas id="bg-particles" aria-hidden="true"></canvas>
+
+    <header class="site-header container">
+      <a class="brand" href="index.html" aria-label="Accueil OFPPT">
+        <span class="logo" aria-hidden="true">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="12" height="12" rx="2" fill="#5BE49B"/>
+            <rect x="22" y="2" width="12" height="12" rx="2" fill="#7C8CF8"/>
+            <rect x="2" y="22" width="12" height="12" rx="2" fill="#9F67FF"/>
+            <rect x="22" y="22" width="12" height="12" rx="2" fill="#00D4FF"/>
+          </svg>
+        </span>
+        <span class="brand-text">OFPPT – ISTA MISSOUR</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Présentation</a>
+        <a href="project.html" class="nav-link active">Projet pratique</a>
+        <a href="schema.html" class="nav-link">Schéma explicatif</a>
+      </nav>
+    </header>
+
+    <main class="container ide">
+      <section class="ide-bar">
+        <h1 class="title gradient">Simulateur d'exécution</h1>
+        <p class="subtitle">Éditez le code, choisissez un langage et exécutez. La console affiche une sortie simulée fidèle au langage.</p>
+        <div class="controls">
+          <label for="language" class="label">Langage</label>
+          <select id="language" class="select">
+            <option value="python">Python</option>
+            <option value="cpp">C++</option>
+            <option value="go">Golang</option>
+          </select>
+          <div class="spacer"></div>
+          <button id="runBtn" class="btn btn-primary">Exécuter le code</button>
+          <button id="clearBtn" class="btn btn-ghost">Effacer</button>
+        </div>
+      </section>
+
+      <section class="ide-body">
+        <div class="editor" aria-label="Éditeur de code">
+          <textarea id="code" spellcheck="false" aria-label="Zone de code" placeholder="# Essayez: print(\"Bonjour OFPPT !\")"></textarea>
+        </div>
+        <div class="console" aria-live="polite" aria-label="Console terminal">
+          <div class="console-head">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+            <span class="console-title">Console</span>
+          </div>
+          <pre id="output" class="console-body"></pre>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>OFPPT ISTA Missour © 2025 — Réalisé par : HAMRI, OUKKOUR, EL-HDIB, MARHOUL.</p>
+      </div>
+    </footer>
+
+    <script src="assets/js/particles.js"></script>
+    <script src="assets/js/common.js"></script>
+    <script src="assets/js/project.js"></script>
+  </body>
+  </html>
+
+

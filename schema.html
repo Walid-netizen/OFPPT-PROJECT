@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Schéma Explicatif — Types de Logiciels | OFPPT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/schema.css" />
+  </head>
+  <body class="theme-dark">
+    <canvas id="bg-particles" aria-hidden="true"></canvas>
+
+    <header class="site-header container">
+      <a class="brand" href="index.html" aria-label="Accueil OFPPT">
+        <span class="logo" aria-hidden="true">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="12" height="12" rx="2" fill="#5BE49B"/>
+            <rect x="22" y="2" width="12" height="12" rx="2" fill="#7C8CF8"/>
+            <rect x="2" y="22" width="12" height="12" rx="2" fill="#9F67FF"/>
+            <rect x="22" y="22" width="12" height="12" rx="2" fill="#00D4FF"/>
+          </svg>
+        </span>
+        <span class="brand-text">OFPPT – ISTA MISSOUR</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Présentation</a>
+        <a href="project.html" class="nav-link">Projet pratique</a>
+        <a href="schema.html" class="nav-link active">Schéma explicatif</a>
+      </nav>
+    </header>
+
+    <main class="container schema">
+      <h1 class="title gradient">Schéma des Logiciels de Programmation</h1>
+      <p class="subtitle">Flux: Éditeur → Compilateur/Interpréteur → Exécution → Débogueur → Sauvegarde (VCS)</p>
+
+      <section class="diagram">
+        <div class="grid">
+          <div class="card accent-blue" data-node="editor">
+            <h3>Éditeur de code</h3>
+            <p>Outil pour écrire et modifier le code source avec coloration et aide.</p>
+          </div>
+
+          <div class="card accent-purple" data-node="compiler">
+            <h3>Compilateur</h3>
+            <p>Traduit le code source en binaire exécutable avant l'exécution.</p>
+          </div>
+
+          <div class="card accent-cyan" data-node="interpreter">
+            <h3>Interpréteur</h3>
+            <p>Exécute le code ligne par ligne sans produire de binaire.</p>
+          </div>
+
+          <div class="card accent-green" data-node="execution">
+            <h3>Exécution</h3>
+            <p>Le programme tourne sur la machine virtuelle ou le système.</p>
+          </div>
+
+          <div class="card accent-mixed" data-node="debugger">
+            <h3>Débogueur</h3>
+            <p>Permet d'inspecter le programme et corriger les erreurs à l'exécution.</p>
+          </div>
+
+          <div class="card accent-dark" data-node="vcs">
+            <h3>VCS (Git)</h3>
+            <p>Versionne le code, suit l'historique et facilite la collaboration.</p>
+          </div>
+        </div>
+
+        <svg class="arrows" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true">
+          <!-- Paths connecting nodes -->
+          <defs>
+            <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+              <polygon points="0 0, 10 5, 0 10" fill="#7C8CF8" />
+            </marker>
+          </defs>
+          <path class="flow" d="M 200 150 C 350 150, 450 150, 600 150" />
+          <path class="flow" d="M 200 150 C 350 150, 450 300, 600 300" />
+          <path class="flow" d="M 600 150 C 750 150, 850 225, 1000 225" />
+          <path class="flow" d="M 600 300 C 750 300, 850 225, 1000 225" />
+          <path class="flow" d="M 1000 225 C 850 400, 600 450, 400 450" />
+          <path class="flow" d="M 400 450 C 300 450, 250 350, 200 300" />
+        </svg>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>OFPPT ISTA Missour © 2025 — Réalisé par : HAMRI, OUKKOUR, EL-HDIB, MARHOUL.</p>
+      </div>
+    </footer>
+
+    <script src="assets/js/particles.js"></script>
+    <script src="assets/js/common.js"></script>
+    <script src="assets/js/schema.js"></script>
+  </body>
+  </html>
+
+
